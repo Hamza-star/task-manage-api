@@ -1,0 +1,11 @@
+# Ignore macOS system files
+.dist/
+
+# Ignore all log files
+*.log
+
+# Ignore the node dependencies folder
+node_modules/
+
+# Ignore local environment credentials
+.env
